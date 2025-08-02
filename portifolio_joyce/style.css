@@ -1,0 +1,163 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Cores principais */
+:root {
+  --vinho: #8B1E3F;
+  --bege: #fdf6e3;
+  --azul: #0d6efd;
+}
+
+/* Corpo do site */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Navegação */
+.bg-vinho {
+  background-color: var(--vinho) !important;
+}
+
+.text-bege {
+  color: var(--bege) !important;
+}
+
+.navbar .nav-link {
+  color: var(--bege) !important;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 5px solid var(--vinho);
+  animation: aparecer 0.8s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--vinho);
+}
+
+.hero p {
+  color: #444;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Animação para imagem do perfil */
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Seções */
+section h2 {
+  color: var(--vinho);
+  font-weight: 700;
+}
+
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* Cards */
+.card-title {
+  color: var(--vinho);
+}
+
+.card {
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Botões */
+.btn,
+.btn-outline-primary,
+.btn-primary {
+  transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+  transform: scale(1.05) translateY(-2px);
+}
+
+/* Carrossel */
+.carousel-item img {
+  max-height: 200px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Rodapé */
+footer {
+  background-color: var(--vinho);
+  color: var(--bege);
+  font-size: 0.95rem;
+}
+
+/* Ícones sociais do rodapé */
+footer a {
+  color: var(--bege);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+footer a:hover {
+  transform: scale(1.2);
+  color: #ffffff;
+}
+
+/* Melhor acessibilidade */
+a:focus, button:focus {
+  outline: 2px dashed var(--azul);
+  outline-offset: 3px;
+}
+
+/* Melhor responsividade em celulares */
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero img {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+/* >>> Novidade: Imagens da seção Minhas Empresas */
+.card-img-top.empresas-img {
+  height: 452px;
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
